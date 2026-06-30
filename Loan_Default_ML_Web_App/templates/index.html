@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html><head><title>Loan Default Predictor</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<h1>Loan Default Prediction System</h1>
+<form method="post">
+<input name="Age" placeholder="Age">
+<input name="Income" placeholder="Income">
+<input name="Loan_Amount" placeholder="Loan Amount">
+<input name="Interest_Rate" placeholder="Interest Rate">
+<input name="Education_Level" placeholder="Education">
+<input name="Housing_Status" placeholder="Housing Status">
+<button>Predict</button>
+</form>
+{% if result %}
+<h2>{{result.risk}}</h2>
+<p>Confidence: {{result.confidence}}%</p>
+{% endif %}
+</body></html>
